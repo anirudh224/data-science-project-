@@ -357,19 +357,6 @@ Review dependencies in the scripts: KPI views referencing RFM outputs require th
 02_sql_scripts_in_PostgreSQL/kpi_test_queries.sql
 ```
 
-Adjust the execution order if your implementation uses different dependencies.
-
-### 7. Open Power BI
-
-Open:
-
-```text
-05_power_bi_dashboard/Retail_analysis.pbix
-```
-
-Update database connections and local CSV paths, then refresh the report.
-
----
 
 ## Validation Checklist
 
